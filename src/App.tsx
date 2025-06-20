@@ -1,4 +1,4 @@
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { createHashRouter, RouterProvider } from "react-router-dom";
 import AuthLayout from "./modules/Shared/AuthLayout/AuthLayout";
 import ForgetPassword from "./modules/Authentcations/ForgotPassword/ForgotPassword";
 import ChangePassword from "./modules/Authentcations/ChangePassword/ChangePassword";
@@ -25,10 +25,10 @@ import UserLIst from "./modules/UserLIst/UserLIst";
 
 import TaskBoard from "./modules/TaskBoard/TaskBoard";
 
-import '../src/modules/Shared/DarkMode/DarkMode.css';
+import "../src/modules/Shared/DarkMode/DarkMode.css";
 import TaskData from "./modules/TaskData/TaskData";
 function App() {
-  const router = createBrowserRouter([
+  const router = createHashRouter([
     {
       path: "",
       element: <AuthLayout />,
