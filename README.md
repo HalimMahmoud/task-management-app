@@ -1,54 +1,55 @@
-# React + TypeScript + Vite
+# ✅ Task Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **task management application** that helps teams and individuals organize, track, and complete tasks efficiently.  
+Built with **React 19**, **Vite**, and styled with **Bootstrap**, this system provides features like task assignment, deadlines, progress tracking, and interactive dashboards.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 📋 Create, update, and delete tasks
+- 👥 Assign tasks to team members
+- 📅 Set due dates with calendar integration
+- 📊 Task progress visualization with **Chart.js**
+- 🔐 Secure authentication with **JWT**
+- 📌 Sidebar navigation for easy access (using `react-pro-sidebar`)
+- 🎨 Responsive UI with **Bootstrap** & **React-Bootstrap**
+- 📢 Toast notifications for feedback (via `react-toastify`)
+- ✅ Form validation with **React Hook Form** + **Yup**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+## 🛠️ Tech Stack
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- **Frontend Framework:** React 19 + Vite
+- **Styling:** Bootstrap, React-Bootstrap, FontAwesome, React-Icons
+- **Forms & Validation:** React Hook Form, Yup, @hookform/resolvers
+- **State & Data:** Axios for API requests, JWT Decode for auth
+- **Charts & Analytics:** Chart.js, react-chartjs-2
+- **Routing:** React Router v7
+- **Notifications:** React Toastify
+- **Dev Tools:** ESLint, TypeScript, gh-pages for deployment
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
-```
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/HalimMahmoud/task-management-app
+   cd task-management-app
+   ```
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+Open http://localhost:5173
+in your browser 🚀
