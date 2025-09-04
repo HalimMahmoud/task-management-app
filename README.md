@@ -53,3 +53,17 @@ Built with **React 19**, **Vite**, and styled with **Bootstrap**, this system pr
 
 Open http://localhost:5173
 in your browser 🚀
+
+## 🔑 Credentials
+
+You can use the following demo accounts to log in:
+
+### 👤 User Account
+
+- **Email:** `4167blue@powerscrews.com`
+- **Password:** `Pass@123`
+
+### 🛠️ Admin Account
+
+- **Email:** `glynnisinquisitive@powerscrews.com`
+- **Password:** `Admin@123`
